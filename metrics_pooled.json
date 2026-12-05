@@ -1,0 +1,41 @@
+{
+ "data": {
+  "students_total": 40,
+  "students_train": 32,
+  "students_test": 8,
+  "responses": 1912,
+  "items": 60,
+  "items_per_lesson": 10,
+  "is_simulated": true,
+  "evaluation": "leave-one-out within lesson, split grouped by student"
+ },
+ "model_partial_pooling": {
+  "n": 367,
+  "auc": 0.6428,
+  "accuracy": 0.5995,
+  "log_loss": 0.676,
+  "brier": 0.2392
+ },
+ "baseline_item_difficulty_only": {
+  "n": 367,
+  "auc": 0.6923,
+  "accuracy": 0.6322,
+  "log_loss": 0.6526,
+  "brier": 0.23
+ },
+ "baseline_item_rate": {
+  "n": 367,
+  "auc": 0.6934,
+  "accuracy": 0.6403,
+  "log_loss": 0.6303,
+  "brier": 0.2203
+ },
+ "calibration": {
+  "a": 1.119,
+  "b": 0.01,
+  "n": 192
+ },
+ "sanity_sim_only": {
+  "difficulty_corr_with_simulated_truth": 0.868
+ }
+}

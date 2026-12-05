@@ -1,0 +1,12 @@
+{
+ "tolerance_mastery_points": 15.0,
+ "cases": 48,
+ "fixed_order": {
+  "mean_questions": 1.56,
+  "reached_target_pct": 100.0
+ },
+ "adaptive": {
+  "mean_questions": 1.35,
+  "reached_target_pct": 100.0
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "students": {
+  "s01": {
+   "theta": 0.202,
+   "lesson_offset": {
+    "atom": -0.318,
+    "cell": -1.035,
+    "newton": 0.172,
+    "ohm": 0.2,
+    "quad": 0.145,
+    "trig": 0.972
+   }
+  },
+  "s02": {
+   "theta": -0.083,
+   "lesson_offset": {
+    "atom": 0.795,
+    "cell": 0.711,
+    "newton": 0.916,
+    "ohm": 0.631,
+    "quad": -0.388,
+    "trig": 0.676
+   }
+  },
+  "s03": {
+   "theta": -0.699,
+   "lesson_offset": {
+    "atom": 0.252,
+    "cell": 0.544,
+    "newton": -0.777,
+    "ohm": 1.04,
+    "quad": 0.209,
+    "trig": 0.669
+   }
+  },
+  "s04": {
+   "theta": 1.075,
+   "lesson_offset": {
+    "atom": -0.132,
+    "cell": -0.917,
+    "newton": 0.127,
+    "ohm": 0.372,
+    "quad": 0.148,
+    "trig": 0.044
+   }
+  },
+  "s05": {
+   "theta": -1.605,
+   "lesson_offset": {
+    "atom": -0.612,
+    "cell": 0.311,
+    "newton": -0.065,
+    "ohm": 0.443,
+    "quad": 0.195,
+    "trig": 0.012
+   }
+  },
+  "s06": {
+   "theta": -0.108,
+   "lesson_offset": {
+    "atom": 0.775,
+    "cell": -0.46,
+    "newton": -0.127,
+    "ohm": -0.552,
+    "quad": -0.09,
+    "trig": -0.246
+   }
+  },
+  "s07": {
+   "theta": -0.819,
+   "lesson_offset": {
+    "atom": -0.05,
+    "cell": 0.478,
+    "newton": -0.675,
+    "ohm": -0.612,
+    "quad": 0.435,
+    "trig": 0.49
+   }
+  },
+  "s08": {
+   "theta": -1.102,
+   "lesson_offset": {
+    "atom": 0.013,
+    "cell": -0.1,
+    "newton": 0.168,
+    "ohm": 0.555,
+    "quad": -0.253,
+    "trig": -0.283
+   }
+  },
+  "s09": {
+   "theta": 0.375,
+   "lesson_offset": {
+    "atom": -0.96,
+    "cell": 0.098,
+    "newton": -0.402,
+    "ohm": 0.355,
+    "quad": 0.16,
+    "trig": 0.244
+   }
+  },
+  "s10": {
+   "theta": 0.196,
+   "lesson_offset": {
+    "atom": 0.157,
+    "cell": -1.197,
+    "newton": 0.272,
+    "ohm": 0.596,
+    "quad": -0.123,
+    "trig": -0.193
+   }
+  },
+  "s11": {
+   "theta": 0.832,
+   "lesson_offset": {
+    "atom": -0.083,
+    "cell": 0.473,
+    "newton": -0.42,
+    "ohm": -0.203,
+    "quad": 0.031,
+    "trig": 0.697
+   }
+  },
+  "s12": {
+   "theta": -1.401,
+   "lesson_offset": {
+    "atom": 0.315,
+    "cell": -0.302,
+    "newton": 0.31,
+    "ohm": 0.16,
+    "quad": 0.249,
+    "trig": -0.162
+   }
+  },
+  "s13": {
+   "theta": -1.838,
+   "lesson_offset": {
+    "atom": 0.071,
+    "cell": 0.71,
+    "newton": -0.011,
+    "ohm": 0.163,
+    "quad": 0.967,
+    "trig": -0.037
+   }
+  },
+  "s14": {
+   "theta": -0.635,
+   "lesson_offset": {
+    "atom": 0.782,
+    "cell": 0.205,
+    "newton": -0.223,
+    "ohm": 0.386,
+    "quad": 0.231,
+    "trig": -0.752
+   }
+  },
+  "s15": {
+   "theta": -1.262,
+   "lesson_offset": {
+    "atom": 0.132,
+    "cell": 0.163,
+    "newton": -0.151,
+    "ohm": -0.931,
+    "quad": 0.139,
+    "trig": -0.153
+   }
+  },
+  "s16": {
+   "theta": -0.02,
+   "lesson_offset": {
+    "atom": -0.305,
+    "cell": -0.614,
+    "newton": 0.105,
+    "ohm": -0.12,
+    "quad": -0.869,
+    "trig": 0.461
+   }
+  },
+  "s17": {
+   "theta": -0.298,
+   "lesson_offset": {
+    "atom": 0.565,
+    "cell": 0.025,
+    "newton": 0.139,
+    "ohm": -0.176,
+    "quad": -0.249,
+    "trig": -0.111
+   }
+  },
+  "s18": {
+   "theta": -2.213,
+   "lesson_offset": {
+    "atom": 0.506,
+    "cell": 0.4,
+    "newton": 0.898,
+    "ohm": 0.135,
+    "quad": 0.004,
+    "trig": -0.62
+   }
+  },
+  "s19": {
+   "theta": -0.673,
+   "lesson_offset": {
+    "atom": 0.082,
+    "cell": -0.148,
+    "newton": 0.171,
+    "ohm": -0.01,
+    "quad": -0.238,
+    "trig": -0.226
+   }
+  },
+  "s20": {
+   "theta": 0.515,
+   "lesson_offset": {
+    "atom": -0.189,
+    "cell": 0.441,
+    "newton": 0.09,
+    "ohm": -0.403,
+    "quad": -0.254,
+    "trig": -0.639
+   }
+  },
+  "s21": {
+   "theta": -0.216,
+   "lesson_offset": {
+    "atom": 0.145,
+    "cell": 0.229,
+    "newton": 0.321,
+    "ohm": -0.263,
+    "quad": 0.332,
+    "trig": 0.841
+   }
+  },
+  "s22": {
+   "theta": -0.112,
+   "lesson_offset": {
+    "atom": 0.969,
+    "cell": -0.512,
+    "newton": 0.649,
+    "ohm": -0.599,
+    "quad": 0.297,
+    "trig": 0.145
+   }
+  },
+  "s23": {
+   "theta": 1.195,
+   "lesson_offset": {
+    "atom": -0.796,
+    "cell": -0.384,
+    "newton": -0.48,
+    "ohm": 0.587,
+    "quad": 0.617,
+    "trig": 1.013
+   }
+  },
+  "s24": {
+   "theta": -0.281,
+   "lesson_offset": {
+    "atom": 0.388,
+    "cell": 0.155,
+    "newton": -0.059,
+    "ohm": -0.44,
+    "quad": 0.527,
+    "trig": 0.201
+   }
+  },
+  "s25": {
+   "theta": 1.955,
+   "lesson_offset": {
+    "atom": -0.027,
+    "cell": 0.165,
+    "newton": -0.158,
+    "ohm": -0.353,
+    "quad": -0.068,
+    "trig": -0.109
+   }
+  },
+  "s26": {
+   "theta": 0.33,
+   "lesson_offset": {
+    "atom": -0.141,
+    "cell": 1.076,
+    "newton": -0.096,
+    "ohm": 0.452,
+    "quad": 0.334,
+    "trig": 0.45
+   }
+  },
+  "s27": {
+   "theta": -0.588,
+   "lesson_offset": {
+    "atom": 0.546,
+    "cell": -1.049,
+    "newton": -0.698,
+    "ohm": 0.545,
+    "quad": 0.31,
+    "trig": 0.173
+   }
+  },
+  "s28": {
+   "theta": 0.136,
+   "lesson_offset": {
+    "atom": 0.042,
+    "cell": -0.54,
+    "newton": -0.127,
+    "ohm": -0.69,
+    "quad": -0.174,
+    "trig": 0.039
+   }
+  },
+  "s29": {
+   "theta": -0.282,
+   "lesson_offset": {
+    "atom": 0.642,
+    "cell": -0.377,
+    "newton": -0.228,
+    "ohm": 0.121,
+    "quad": -0.081,
+    "trig": 0.985
+   }
+  },
+  "s30": {
+   "theta": 1.526,
+   "lesson_offset": {
+    "atom": 0.5,
+    "cell": -0.159,
+    "newton": 0.102,
+    "ohm": -0.076,
+    "quad": -0.197,
+    "trig": -0.165
+   }
+  },
+  "s31": {
+   "theta": -0.828,
+   "lesson_offset": {
+    "atom": 0.519,
+    "cell": -0.302,
+    "newton": -0.169,
+    "ohm": -0.062,
+    "quad": -0.358,
+    "trig": 0.247
+   }
+  },
+  "s32": {
+   "theta": -1.091,
+   "lesson_offset": {
+    "atom": -0.062,
+    "cell": 0.801,
+    "newton": -0.346,
+    "ohm": -0.72,
+    "quad": -0.17,
+    "trig": 0.168
+   }
+  },
+  "s33": {
+   "theta": -2.311,
+   "lesson_offset": {
+    "atom": 0.083,
+    "cell": 0.287,
+    "newton": -0.509,
+    "ohm": -0.055,
+    "quad": 1.044,
+    "trig": -0.454
+   }
+  },
+  "s34": {
+   "theta": 1.107,
+   "lesson_offset": {
+    "atom": -1.16,
+    "cell": 0.059,
+    "newton": -0.567,
+    "ohm": -0.208,
+    "quad": 0.227,
+    "trig": -0.592
+   }
+  },
+  "s35": {
+   "theta": -0.716,
+   "lesson_offset": {
+    "atom": 0.108,
+    "cell": -1.097,
+    "newton": -0.17,
+    "ohm": 0.399,
+    "quad": -0.571,
+    "trig": -0.256
+   }
+  },
+  "s36": {
+   "theta": -0.786,
+   "lesson_offset": {
+    "atom": -0.106,
+    "cell": -0.571,
+    "newton": 0.11,
+    "ohm": -0.54,
+    "quad": -0.955,
+    "trig": -0.24
+   }
+  },
+  "s37": {
+   "theta": 0.608,
+   "lesson_offset": {
+    "atom": 0.512,
+    "cell": 0.811,
+    "newton": -0.135,
+    "ohm": 0.154,
+    "quad": 0.713,
+    "trig": 0.483
+   }
+  },
+  "s38": {
+   "theta": -0.769,
+   "lesson_offset": {
+    "atom": -0.223,
+    "cell": 0.01,
+    "newton": -0.14,
+    "ohm": 0.247,
+    "quad": -0.25,
+    "trig": -0.412
+   }
+  },
+  "s39": {
+   "theta": -1.135,
+   "lesson_offset": {
+    "atom": -1.149,
+    "cell": -0.166,
+    "newton": -0.8,
+    "ohm": -0.144,
+    "quad": 0.302,
+    "trig": -0.308
+   }
+  },
+  "s40": {
+   "theta": -0.787,
+   "lesson_offset": {
+    "atom": -1.122,
+    "cell": -0.81,
+    "newton": 0.203,
+    "ohm": 0.433,
+    "quad": 0.318,
+    "trig": -0.032
+   }
+  }
+ },
+ "item_difficulty": {
+  "quad1": 0.284,
+  "quad2": -1.291,
+  "quad3": 0.773,
+  "quad4": 0.463,
+  "quad5": -0.546,
+  "trig1": 0.928,
+  "trig2": 1.203,
+  "trig3": -0.336,
+  "trig4": -0.764,
+  "trig5": -0.137,
+  "newton1": 0.956,
+  "newton2": -1.324,
+  "newton3": -0.001,
+  "newton4": -0.537,
+  "newton5": 0.397,
+  "ohm1": -1.046,
+  "ohm2": -0.292,
+  "ohm3": 1.205,
+  "ohm4": 1.451,
+  "ohm5": 0.653,
+  "atom1": 0.023,
+  "atom2": 0.634,
+  "atom3": -0.569,
+  "atom4": -0.887,
+  "atom5": 1.434,
+  "cell1": -1.004,
+  "cell2": 0.578,
+  "cell3": -1.093,
+  "cell4": 0.523,
+  "cell5": -0.44,
+  "quad6": -1.495,
+  "quad7": 1.462,
+  "quad8": 0.696,
+  "quad9": -0.811,
+  "quad10": -0.944,
+  "trig6": 1.437,
+  "trig7": -0.698,
+  "trig8": 0.046,
+  "trig9": 1.161,
+  "trig10": 0.755,
+  "newton6": -0.911,
+  "newton7": -0.617,
+  "newton8": 0.711,
+  "newton9": 0.435,
+  "newton10": 0.498,
+  "ohm6": -1.282,
+  "ohm7": -0.07,
+  "ohm8": 0.142,
+  "ohm9": 0.824,
+  "ohm10": 1.206,
+  "atom6": 0.574,
+  "atom7": -1.146,
+  "atom8": -1.188,
+  "atom9": -0.084,
+  "atom10": -0.176,
+  "cell6": 0.703,
+  "cell7": -1.442,
+  "cell8": -1.409,
+  "cell9": 0.209,
+  "cell10": -1.339
+ }
+}

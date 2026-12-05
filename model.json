@@ -1,0 +1,219 @@
+{
+ "version": 1,
+ "type": "1pl_irt",
+ "prior": {
+  "sd_theta": 1.0,
+  "sd_gamma": 2.0,
+  "calib_a": 1.119,
+  "calib_b": 0.01
+ },
+ "default_difficulty": -0.0,
+ "items": {
+  "quad1": 0.2604,
+  "quad2": -0.7576,
+  "quad3": 0.2649,
+  "quad4": 0.4842,
+  "quad5": -0.4951,
+  "trig1": 0.1041,
+  "trig2": 0.4155,
+  "trig3": -0.3222,
+  "trig4": -0.2328,
+  "trig5": -0.1472,
+  "newton1": 0.3917,
+  "newton2": -0.6163,
+  "newton3": 0.4392,
+  "newton4": -0.171,
+  "newton5": 0.3212,
+  "ohm1": -0.2359,
+  "ohm2": -0.2205,
+  "ohm3": 0.3196,
+  "ohm4": 0.3759,
+  "ohm5": 0.3465,
+  "atom1": 0.0357,
+  "atom2": 0.2129,
+  "atom3": 0.0728,
+  "atom4": -0.2068,
+  "atom5": 0.302,
+  "cell1": -0.5849,
+  "cell2": 0.3726,
+  "cell3": -0.2681,
+  "cell4": 0.3303,
+  "cell5": -0.0898,
+  "quad6": -0.2711,
+  "quad7": 0.4277,
+  "quad8": 0.1453,
+  "quad9": -0.3444,
+  "quad10": -0.3457,
+  "trig6": 0.4157,
+  "trig7": -0.2399,
+  "trig8": 0.1404,
+  "trig9": 0.2625,
+  "trig10": 0.1393,
+  "newton6": -0.465,
+  "newton7": -0.13,
+  "newton8": 0.427,
+  "newton9": 0.096,
+  "newton10": 0.0759,
+  "ohm6": -0.6961,
+  "ohm7": -0.0323,
+  "ohm8": 0.0009,
+  "ohm9": 0.2193,
+  "ohm10": 0.4307,
+  "atom6": 0.0567,
+  "atom7": -0.3095,
+  "atom8": -0.2986,
+  "atom9": 0.1031,
+  "atom10": -0.1551,
+  "cell6": 0.373,
+  "cell7": -0.4316,
+  "cell8": -0.2328,
+  "cell9": -0.0139,
+  "cell10": -0.0488
+ },
+ "lessons": {
+  "quad": {
+   "lesson_id": "quad",
+   "lesson_name": "الجبر: المعادلات التربيعية",
+   "items": [
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "quad5",
+    "quad6",
+    "quad7",
+    "quad8",
+    "quad9",
+    "quad10"
+   ],
+   "mean_difficulty": -0.0631
+  },
+  "trig": {
+   "lesson_id": "trig",
+   "lesson_name": "حساب المثلثات: النسب الأساسية",
+   "items": [
+    "trig1",
+    "trig2",
+    "trig3",
+    "trig4",
+    "trig5",
+    "trig6",
+    "trig7",
+    "trig8",
+    "trig9",
+    "trig10"
+   ],
+   "mean_difficulty": 0.0535
+  },
+  "newton": {
+   "lesson_id": "newton",
+   "lesson_name": "الفيزياء: قوانين نيوتن",
+   "items": [
+    "newton1",
+    "newton2",
+    "newton3",
+    "newton4",
+    "newton5",
+    "newton6",
+    "newton7",
+    "newton8",
+    "newton9",
+    "newton10"
+   ],
+   "mean_difficulty": 0.0369
+  },
+  "ohm": {
+   "lesson_id": "ohm",
+   "lesson_name": "الفيزياء: قانون أوم",
+   "items": [
+    "ohm1",
+    "ohm2",
+    "ohm3",
+    "ohm4",
+    "ohm5",
+    "ohm6",
+    "ohm7",
+    "ohm8",
+    "ohm9",
+    "ohm10"
+   ],
+   "mean_difficulty": 0.0508
+  },
+  "atom": {
+   "lesson_id": "atom",
+   "lesson_name": "الكيمياء: التركيب الذري",
+   "items": [
+    "atom1",
+    "atom2",
+    "atom3",
+    "atom4",
+    "atom5",
+    "atom6",
+    "atom7",
+    "atom8",
+    "atom9",
+    "atom10"
+   ],
+   "mean_difficulty": -0.0187
+  },
+  "cell": {
+   "lesson_id": "cell",
+   "lesson_name": "الأحياء: الخلية ووظائفها",
+   "items": [
+    "cell1",
+    "cell2",
+    "cell3",
+    "cell4",
+    "cell5",
+    "cell6",
+    "cell7",
+    "cell8",
+    "cell9",
+    "cell10"
+   ],
+   "mean_difficulty": -0.0594
+  }
+ },
+ "trained_on": "simulated responses (see data/README.md) - not real students",
+ "metrics": {
+  "data": {
+   "students_total": 40,
+   "students_train": 32,
+   "students_test": 8,
+   "responses": 1912,
+   "items": 60,
+   "items_per_lesson": 10,
+   "is_simulated": true,
+   "evaluation": "leave-one-out within lesson, split grouped by student"
+  },
+  "model_partial_pooling": {
+   "n": 367,
+   "auc": 0.6428,
+   "accuracy": 0.5995,
+   "log_loss": 0.676,
+   "brier": 0.2392
+  },
+  "baseline_item_difficulty_only": {
+   "n": 367,
+   "auc": 0.6923,
+   "accuracy": 0.6322,
+   "log_loss": 0.6526,
+   "brier": 0.23
+  },
+  "baseline_item_rate": {
+   "n": 367,
+   "auc": 0.6934,
+   "accuracy": 0.6403,
+   "log_loss": 0.6303,
+   "brier": 0.2203
+  },
+  "calibration": {
+   "a": 1.119,
+   "b": 0.01,
+   "n": 192
+  },
+  "sanity_sim_only": {
+   "difficulty_corr_with_simulated_truth": 0.868
+  }
+ }
+}
